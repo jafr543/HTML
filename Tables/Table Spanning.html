@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exampl - rowspan and colspan</title>
+   
+</head>
+<body style="font-size:20px">
+
+    <p>Example Table With colspan and rowspan:</p>
+    <table style="width:50%;" border="1px;">
+        <caption>List of Employees</caption>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Job</th>          
+            <th>Department</th>
+            <th>Salary</th>
+        </tr>
+        <tr>
+            <td>Jafr Jaber</td>
+            <td>20</td>
+            <td>Full Stack Developer</td>          
+            <td>Development</td>
+            <td>2000</td>
+        </tr>
+        <tr>
+            <td>Noor Jaber</td>
+            <td>25</td>
+            <td>Civil Engineer</td>        
+            <td rowspan="2">Design</td>
+            <td>1700</td>
+        </tr>
+        <tr>
+            <td>Huda Ahmed</td>
+            <td>25</td>
+            <td>Designer</td>        
+            <!-- the Design is covered above  -->
+            <td>1700</td>
+        </tr>
+        <tr >
+            <td>Ali Maher</td>
+            <td>35</td>
+            <td>Manager</td>       
+            <td>General</td>
+            <td>2700</td>
+        </tr>
+       <tr>
+        <td>Omar Hamdan</td>
+        <td>40</td>
+        <td>Marketer</td>
+        <td>Marketing</td>
+        <td> 2000</td>
+       </tr>
+       <tr>
+        <td colspan="4" ><b>Total</b></td>
+        <!-- the total mereged in 4 columns  -->
+        <td><b>8600</b></td>
+       </tr>
+
+    </table>
+
+
+
+</body>
+</html>
